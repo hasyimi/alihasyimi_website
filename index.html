@@ -1,169 +1,296 @@
-<!DOCTYPE html>
-<html lang="id">
+<!doctype html>
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ali Hasyimi — Sedang Maintenance</title>
-  <meta name="description" content="Website Ali Hasyimi sedang diperbarui. Segera kembali." />
-  <meta name="robots" content="noindex, nofollow" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Inter:wght@500;700;800&family=Poppins:wght@300;400&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      --bg: #0A0A0A;
-      --cream: #FFF3D6;
-      --sand: #D4C6BD;
-      --muted: #888888;
-      --border: #222222;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html, body { height: 100%; }
-    body {
-      background: var(--bg);
-      color: var(--cream);
-      font-family: 'Poppins', sans-serif;
-      font-weight: 300;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
-      overflow-x: hidden;
-      background-image:
-        linear-gradient(var(--border) 1px, transparent 1px),
-        linear-gradient(90deg, var(--border) 1px, transparent 1px);
-      background-size: 48px 48px;
-      background-position: center;
-    }
-    body::before {
-      content: "";
-      position: fixed; inset: 0;
-      background: radial-gradient(ellipse at center, transparent 0%, var(--bg) 75%);
-      pointer-events: none;
-    }
-    main {
-      position: relative;
-      text-align: center;
-      max-width: 560px;
-      width: 100%;
-    }
-    .art { width: min(320px, 70vw); height: auto; margin: 0 auto 40px; display: block; }
-    .draw { stroke-dasharray: 700; stroke-dashoffset: 700; animation: draw 3s ease-out forwards; }
-    @keyframes draw { to { stroke-dashoffset: 0; } }
-    @keyframes pulse { 0%, 100% { opacity: .25; } 50% { opacity: 1; } }
-    .tag {
-      display: inline-flex; align-items: center; gap: 10px;
-      font-family: 'Inter', sans-serif; font-weight: 500;
-      font-size: 12px; letter-spacing: .2em; text-transform: uppercase;
-      color: var(--sand);
-      border: 1px solid var(--border);
-      padding: 8px 14px;
-      margin-bottom: 24px;
-    }
-    .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--cream); animation: pulse 1.6s ease-in-out infinite; }
-    h1 {
-      font-family: 'Inter', sans-serif; font-weight: 800;
-      font-size: clamp(32px, 7vw, 52px); line-height: 1.1;
-      letter-spacing: -.02em; margin-bottom: 16px;
-    }
-    blockquote { margin-bottom: 36px; }
-    h1 {
-      font-family: 'Caveat', cursive; font-weight: 600;
-      font-size: clamp(36px, 8vw, 56px); line-height: 1.15;
-      letter-spacing: 0; margin-bottom: 12px;
-    }
-    cite { font-family: 'Caveat', cursive; font-style: normal; font-size: 24px; color: var(--sand); }
-    .links { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
-    .btn {
-      font-family: 'Inter', sans-serif; font-weight: 700; font-size: 13px;
-      letter-spacing: .08em; text-transform: uppercase; text-decoration: none;
-      padding: 14px 24px; border: 1px solid var(--cream); color: var(--cream);
-      transition: background .3s ease, color .3s ease;
-    }
-    .btn:hover, .btn:focus-visible { background: var(--cream); color: var(--bg); outline: none; }
-    .btn.solid { background: var(--cream); color: var(--bg); }
-    .btn.solid:hover, .btn.solid:focus-visible { background: transparent; color: var(--cream); }
-    .padel {
-      display: inline-flex; align-items: center; gap: 14px;
-      margin-top: 36px; padding: 10px 18px 10px 10px;
-      border: 1px solid var(--border); color: var(--sand); text-decoration: none;
-      text-align: left; transition: border-color .3s ease, color .3s ease;
-    }
-    .padel:hover, .padel:focus-visible { border-color: var(--cream); color: var(--cream); outline: none; }
-    .padel__icon {
-      width: 52px; height: 52px; flex: none; display: grid; place-items: center;
-      border: 1px solid var(--cream); border-radius: 50%;
-    }
-    .padel__icon svg { width: 32px; height: 32px; }
-    .padel__text { font-family: 'Inter', sans-serif; font-size: 12px; line-height: 1.4; }
-    .padel__text strong { display: block; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--cream); }
-    footer { margin-top: 48px; font-size: 12px; color: var(--muted); }
-    @media (prefers-reduced-motion: reduce) {
-      .draw { animation: none; stroke-dashoffset: 0; }
-      .dot { animation: none; }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ali Hasyimi, entrepreneur in Depok, Indonesia</title>
+<meta name="description" content="Ali Hasyimi builds businesses, from travel to technology. Five companies founded or led since 2010. Today CEO of BeZhoe.">
+<link rel="canonical" href="https://alihasyimi.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://alihasyimi.com/">
+<meta property="og:title" content="Ali Hasyimi, entrepreneur in Depok, Indonesia">
+<meta property="og:description" content="Ali Hasyimi builds businesses, from travel to technology. Five companies founded or led since 2010. Today CEO of BeZhoe.">
+<meta property="og:image" content="https://alihasyimi.com/assets/share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#e6efee">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preload" href="fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<noscript><style>.whole{display:none!important}.stage,.contact form{display:none}.route{display:block}.chapters{padding:0 clamp(16px,4vw,56px)}.chapter,.last{display:block;min-height:0;padding:24px 0}.card,.last .card{display:grid;gap:12px;position:static;width:auto;max-width:none;margin:0;padding:0;background:none;box-shadow:none;transform:none}.nav{position:static}</style></noscript>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Ali Hasyimi","url":"https://alihasyimi.com/","image":"https://alihasyimi.com/assets/share.jpg","jobTitle":"CEO and co-founder","worksFor":{"@type":"Organization","name":"PT BeZhoe InfoTek Indonesia","url":"https://bezhoe.id/"},"sameAs":["https://www.linkedin.com/in/ali-hasyimi-s-e-m-b-a-0b86701b3/","https://www.instagram.com/alihasyimii/"]}</script>
 </head>
 <body>
-  <main>
-    <svg class="art" viewBox="0 0 320 220" fill="none" stroke="#FFF3D6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Sketsa gunung">
-      <!-- sun -->
-      <g stroke="#D4C6BD">
-        <path class="draw" d="M262 52c-8-12-26-11-31 2-5 13 6 26 19 25 13-1 22-13 18-25" />
-        <path class="draw" d="M265 48c-6-9-20-8-24 2" opacity=".5" />
-        <path d="M246 20v-6M276 28l4-5M288 56h7M277 85l5 5M215 30l-4-5" opacity=".6" />
-      </g>
-      <!-- back mountain -->
-      <path class="draw" stroke="#D4C6BD" d="M8 190c22-30 40-62 58-88 6-8 10-9 15-1 14 22 30 52 46 78" />
-      <!-- main mountain -->
-      <path class="draw" d="M52 192C84 140 116 88 150 38c4-6 8-6 12 0 34 52 70 106 104 154" />
-      <path class="draw" d="M56 188C88 138 118 90 152 42" opacity=".35" />
-      <!-- snow cap -->
-      <path d="M134 62l10 12 8-9 9 11 8-10 9 11" stroke-width="1.4" />
-      <!-- shading hatching -->
-      <g stroke="#D4C6BD" stroke-width="1" opacity=".55">
-        <path d="M158 56l-10 28M164 66l-14 36M170 78l-18 44M176 92l-22 52M184 108l-26 60M194 128l-28 56M206 148l-26 40M220 166l-24 24" />
-      </g>
-      <!-- right mountain -->
-      <path class="draw" stroke="#D4C6BD" d="M236 192c14-26 28-48 44-70 5-7 9-7 13 0 8 14 16 44 22 68" />
-      <!-- ridge lines -->
-      <path d="M150 42c-2 22 6 38 -2 70M162 42c4 24 14 50 10 82" stroke="#D4C6BD" stroke-width="1" opacity=".5" />
-      <!-- ground -->
-      <path d="M4 194c40-4 80 2 120-1s90 3 130 0 50 2 62-1" />
-      <path d="M30 204c30-3 60 1 90-1M170 204c30 2 60-2 100 0" stroke="#D4C6BD" opacity=".5" />
-      <!-- pine trees -->
-      <g stroke="#D4C6BD">
-        <path d="M24 192v-22M24 170l-8 12M24 170l8 12M24 178l-10 12M24 178l10 12" />
-        <path d="M44 192v-16M44 176l-6 9M44 176l6 9M44 182l-7 8M44 182l7 8" />
-        <path d="M292 192v-18M292 174l-7 10M292 174l7 10M292 181l-9 9M292 181l9 9" />
-      </g>
-      <!-- birds -->
-      <g stroke="#D4C6BD" stroke-width="1.3">
-        <path d="M92 40q6-8 12 0q6-8 12 0" />
-        <path d="M70 62q4-6 8 0q4-6 8 0" opacity=".7" />
-      </g>
-    </svg>
+<a class="skip" href="#companies">Skip to companies</a>
+<header class="nav">
+  <a class="brand" href="#top">Ali Hasyimi</a>
+  <nav aria-label="Main">
+    <a href="#now">Current work</a>
+    <a class="far" href="#companies">Companies</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
 
-    <div class="tag"><span class="dot"></span>Under Maintenance</div>
-    <blockquote>
-      <h1>&ldquo;Once a year, go someplace you&rsquo;ve never been before.&rdquo;</h1>
-      <cite>&mdash; Dalai Lama</cite>
-    </blockquote>
+<main id="top">
+  <div class="route">
+    <nav class="jump" id="jump" aria-label="Skip ahead"><a href="#now" id="ahead">Current work</a><a href="#contact">Contact</a></nav>
+    <div class="stage">
+      <div class="scene" aria-hidden="true">
+        <img class="on" data-scene="start" fetchpriority="high" src="assets/rinjani-summit.webp" alt="">
+        <img data-scene="cnt" src="assets/london.webp" alt="">
+        <img data-scene="y2017" loading="lazy" src="assets/sales-mission.webp" alt="">
+        <img data-scene="lima" src="assets/k-laser.webp" alt="">
+        <img data-scene="flat" src="assets/ground-deep.webp" alt="">
+        <div data-scene="zen"></div><div data-scene="zana"></div>
+      </div>
+      <div class="turn">
+      <i></i><i></i><i></i><i></i><i></i>
+      <div class="phone">
+        <div class="screen">
+          <div class="bar"><span class="year" id="year">2010</span><span id="barnote">to today</span><img class="face" src="assets/face.webp" width="160" height="160" alt="Ali Hasyimi"></div>
+          <div class="map" id="map">
+            <div class="world" id="world">
+              <svg viewBox="0 0 360 540" width="360" height="540" aria-hidden="true">
+                <defs>
+                  <linearGradient id="sky" x2="0" y2="1">
+                    <stop stop-color="#9acdd0"/><stop offset="1" stop-color="#fff6d9"/>
+                  </linearGradient>
+                  <linearGradient id="rock" x2=".2" y2="1">
+                    <stop stop-color="#5e9297"/><stop offset="1" stop-color="#bdd1bc"/>
+                  </linearGradient>
+                  <linearGradient id="hill" x2=".3" y2="1">
+                    <stop stop-color="#d5daae"/><stop offset=".6" stop-color="#91b9a1"/><stop offset="1" stop-color="#426e69"/>
+                  </linearGradient>
+                  <linearGradient id="wood" x2="0" y2="1">
+                    <stop stop-color="#aac19a"/><stop offset="1" stop-color="#609385"/>
+                  </linearGradient>
+                  <path id="pine" d="M-1 0v-5h-7l5-8h-3l4-7h-2l4-10 4 10H2l4 7H3l5 8H1v5Z"/>
+                  <g id="grove">
+                    <use href="#pine" transform="translate(-13 2) scale(.67)"/><use href="#pine"/>
+                    <use href="#pine" transform="translate(10 4) scale(.5)"/><use href="#pine" transform="translate(17 5) scale(.8)"/>
+                  </g>
+                  <g id="hiker" stroke-linecap="round" stroke-linejoin="round">
+                    <ellipse rx="12" ry="2.5" fill="#0d3942" opacity=".35"/>
+                    <g stroke="#0f272c" fill="none">
+                      <path d="M-3-18L-5-10-11-3-9-2M-2-17L6-10 5-2H8" stroke-width="4"/>
+                      <path d="M13-23L16 0" stroke-width="1.7"/>
+                      <path d="M-2-28L6-20 13-23" stroke-width="4"/>
+                    </g>
+                    <path d="M-7-30L1-31 2-16-7-14Z" fill="currentColor" stroke="#0f272c" stroke-width="1.8"/>
+                    <rect x="-12" y="-29" width="8" height="13" rx="3" fill="#0d3942" transform="rotate(14 -8 -22)"/>
+                    <circle cy="-35" r="4.5" fill="#0f272c"/>
+                    <path d="M-5-35Q-5-43 4-39L5-36H8V-34Z" fill="currentColor" stroke="#0f272c" stroke-width="1.3"/>
+                  </g>
+                </defs>
 
-    <div class="links">
-      <a class="btn solid" href="https://wa.me/6281210701590" target="_blank" rel="noopener">WhatsApp</a>
-      <a class="btn" href="https://www.instagram.com/alihasyimii/" target="_blank" rel="noopener">Instagram</a>
-      <a class="btn" href="mailto:aliihasyimii@gmail.com">Email Saya</a>
+                <!-- Dawn over the crater rim. The skyline continues behind the lower ridges. -->
+                <path fill="url(#sky)" d="M-240-65H600V155H-240Z"/>
+                <circle id="sun" fill="#fff4c9" r="26"/>
+                <path fill="#fff" opacity=".54" d="M-75 54Q0 43 34 50L84 55H-75M228 45Q269 38 283 41L309 44 416 46ZM182 64Q219 60 258 65Z"/>
+                <path fill="#99babe" d="M-240 75L-15 69 9 77 30 65 65 94 114 57 189 95 229 73 244 77 276 60 300 74 326 52 350 71 380 56 600 82V290H-240Z"/>
+                <path fill="#709fa5" d="M180 131L266 88 282 93 320 74 361 96 399 71 600 89V280H-240V104L-21 71 74 101Z"/>
+                <path fill="url(#rock)" d="M-240 207L8 113 49 82 62 79 78 62 88 59 116 28 126 32 146 56 152 58 177 83 199 88 209 98 258 121 332 163 600 106V330H-240Z"/>
+                <path fill="#f8e4be" d="M116 28L126 32 146 56 152 58 177 83 199 88 209 98 252 119 185 99 163 92 144 77 159 98 127 73 123 53 113 68Z"/>
+                <path fill="#cfe2d4" d="M116 28L106 49 81 75 65 107 72 84 29 117 51 97 62 79 78 62 88 59Z"/>
+                <path fill="#346975" opacity=".64" d="M116 28L101 68 91 77 66 130 78 92 51 135 81 74ZM113 68L123 53 112 95 82 142ZM128 79L165 113 148 108 168 144 133 113Z"/>
+                <path fill="#e6efee" opacity=".62" d="M-100 139Q33 120 77 127L144 133 52 135 115 141H-100ZM270 132L317 127 300 123 484 112V132Z"/>
+                <path stroke="#174c57" d="M249 31q5-1 7 3 3-5 8-5M265 42q3-1 5 2 2-4 5-4" stroke-width="1.4" fill="none"/>
+
+                <!-- The far ascent, the high shoulder and the saddle below it. -->
+                <path fill="url(#hill)" d="M-240 196L114 157 175 127 213 120 243 124 274 147 307 170 365 172 600 184V400H-240Z"/>
+                <path fill="#699887" d="M244 125L274 147 307 170 365 172 600 184V288L346 241 293 220 274 170ZM211 163L161 228 206 204 199 225 127 264 132 195Z"/>
+                <path fill="#447b76" d="M-240 155L-13 134 38 162 73 179 99 185 122 195 145 216 194 234 250 243 269 242 366 193 600 165V370H-240Z"/>
+                <path fill="url(#hill)" d="M-240 218L33 193 81 181 113 188 145 216 194 234 250 243 269 242 366 193 600 176V413H-240Z"/>
+                <path fill="#578675" d="M-35 238L82 197 74 235 40 265 113 234 87 280 155 257 211 268 364 220 432 325H-35Z"/>
+                <path fill="#3b716b" d="M-45 302L38 251 83 234 42 259 17 290 87 260 77 284 141 269 110 328Z"/>
+                <g fill="#457870">
+                  <use href="#grove" transform="translate(330 221) scale(.8)"/><use href="#grove" transform="translate(300 238) scale(.48)"/>
+                  <use href="#grove" transform="translate(49 261) scale(.72)"/><use href="#pine" transform="translate(76 257) scale(.5)"/>
+                </g>
+
+                <!-- Broken ground at Naavee, with forested foothills below. -->
+                <path fill="url(#hill)" d="M-240 268L0 300 51 317 86 323 112 319 136 295 159 286 181 296 219 331 277 335 348 305 600 247V545H-240Z"/>
+                <path fill="#dce0b6" d="M92 327L126 317 137 301 159 286 181 296 219 331 278 335 223 340 175 326 154 312 134 326Z"/>
+                <path fill="#568579" d="M-100 278L0 300 51 317 86 323 112 319 89 346 39 355 86 354 60 379-95 434ZM159 286L136 312 141 310 130 324 160 307 194 332 172 311 176 312Z"/>
+                <path fill="#376f64" d="M600 241L346 307 308 352 246 375 146 399 80 389 10 340-240 312V570H600Z"/>
+                <g fill="#2d685e">
+                  <use href="#grove" transform="translate(309 359) scale(.82)"/><use href="#grove" transform="translate(350 340) scale(1.4)"/>
+                  <use href="#grove" transform="translate(271 379) scale(.67)"/><use href="#grove" transform="translate(36 376) scale(.9)"/>
+                </g>
+                <path fill="url(#wood)" d="M-240 345L30 370Q130 398 208 381T326 393L600 351V580H-240Z"/>
+                <path fill="#cadaae" d="M92 487Q140 470 154 450T228 421L262 406 292 399 261 422Q209 439 188 461T92 487Z"/>
+                <g fill="#487d69">
+                  <use href="#grove" transform="translate(38 444) scale(1.5)"/><use href="#grove" transform="translate(86 441) scale(.7)"/>
+                  <use href="#grove" transform="translate(250 472) scale(.82)"/><use href="#grove" transform="translate(285 467) scale(1.32)"/>
+                </g>
+                <path fill="#326659" d="M-240 318L0 422Q95 450 159 480T363 427L600 350V715H-240Z"/>
+                <path fill="#96b390" d="M-36 437Q43 425 128 461T235 482L151 518-36 502Z"/>
+                <g fill="#174c49">
+                  <use href="#grove" transform="translate(6 501) scale(2)"/><use href="#grove" transform="translate(340 475) scale(2.1)"/>
+                  <use href="#grove" transform="translate(276 516) scale(1.6)"/><use href="#grove" transform="translate(206 524) scale(1.2)"/>
+                </g>
+                <path fill="#174c49" d="M-240 392Q72 527 156 516T415 427L600 413V860H-240Z"/>
+
+                <path id="bed"/><path id="faint"/><path id="bright"/>
+                <path id="ahead-trail" d="M240 126Q219 117 201 118T181 110L185 102Q185 98 154 90T149 80Q161 79 145 68L128 54 116 28"/>
+                <g id="partners"><use href="#hiker"/></g>
+                <g id="ali"><use href="#hiker"/></g>
+              </svg>
+            </div>
+            <div id="stops" role="group" aria-label="Chapters of the climb"></div>
+          </div>
+          <div class="sheet" id="sheet"></div>
+        </div>
+        <div class="apps" id="apps" aria-hidden="true">
+          <img data-app="zana-home" src="assets/apps/zana-home.webp" width="780" height="1688" fetchpriority="low" alt="">
+          <img data-app="zana-dashboard" src="assets/apps/zana-dashboard.webp" width="780" height="1688" fetchpriority="low" alt="">
+          <img data-app="zen-home" src="assets/apps/zendekia-teacher-home.webp" width="780" height="1688" fetchpriority="low" alt="">
+          <img data-app="zen-attendance" src="assets/apps/zendekia-attendance.webp" width="780" height="1688" fetchpriority="low" alt="">
+        </div>
+      </div>
+      </div>
     </div>
+    <div class="chapters">
+      <section class="chapter hero" data-stop="start">
+        <div class="card">
+        <h1>I build businesses, from travel to technology</h1>
+        <p class="lead">I’m Ali Hasyimi, an entrepreneur in Indonesia. Since 2010, I’ve founded or led five companies across travel, consulting and technology. Today, I lead BeZhoe.</p>
+        <div class="acts"><a class="btn" href="#contact">Contact Ali</a><a class="txt" href="#companies">See all five companies</a></div>
+        </div>
+      </section>
+      <section class="chapter whole" data-stop="start">
+        <div class="card">
+        <h2>My climb so far</h2>
+        <p class="lead">Tap a chapter or scroll to climb.</p>
+        </div>
+      </section>
+      <section class="chapter" data-stop="cnt">
+        <div class="card">
+        <h2>I started in travel</h2>
+        <p class="lead">In 2010 I co-founded CNT Travel. We took people on holidays and on hajj and umroh trips. I still direct the company.</p>
+        <p class="state run"><span>Running since 2010</span></p>
+        </div>
+      </section>
+      <section class="chapter" data-stop="y2017">
+        <div class="card">
+        <h2>Travel took me to many countries</h2>
+        <p class="lead">In 2017 I visited Jerusalem, New York, Boston and London. I guided travellers and represented Indonesia at travel shows and on sales missions.</p>
+        </div>
+      </section>
+      <section class="chapter" data-stop="naavee">
+        <div class="card">
+        <h2>What I learned at Naavee</h2>
+        <p class="lead">At Naavee, our startup, we built apps for shipping companies and seafarers. It didn’t work out as I’d hoped, but I took what I’d learned about building software with me.</p>
+        <p class="state end"><span>2018 to 2024</span></p>
+        </div>
+      </section>
+      <section class="chapter" data-stop="hatra">
+        <div class="card">
+        <h2>I still had further to climb</h2>
+        <p class="lead">I joined Hatra Group Resources and spent two years as president director of the holding company. From that ridge I could see a higher peak.</p>
+        <p class="state end"><span>2023 to 2025</span></p>
+        </div>
+      </section>
+      <section class="chapter" data-stop="lima">
+        <div class="card">
+        <h2>I kept a low profile for a while</h2>
+        <p class="lead">Friends and I started a consultancy, Lima Pilar Capital. That led us into a new business, distributing K-Laser in Indonesia.</p>
+        <p class="state run"><span>Running since 2025</span></p>
+        <a class="txt" href="https://klaser.id/">Visit klaser.id</a>
+        </div>
+      </section>
+      <section class="chapter" id="now" data-stop="bezhoe">
+        <div class="card">
+        <h2>Firman and I are still climbing</h2>
+        <p class="lead">Technology keeps drawing me back. Today my old friend Firman and I lead PT BeZhoe InfoTek Indonesia together. Our next challenge is building software in the age of AI.</p>
+        <p class="state run"><span>Running since 2016</span></p>
+        </div>
+      </section>
+      <section class="chapter" data-stop="bezhoe" data-app="zana-home" data-scene="zana">
+        <div class="card">
+        <h2>Zana runs a company’s back office</h2>
+        <p class="lead">BeZhoe’s ERP, with 13 modules from finance to sales and projects, and one search across all of them.</p>
+        <p class="cap">The app screens show demo data.</p>
+        <a class="txt" href="https://bezhoe.id/products/zana">See Zana on bezhoe.id</a>
+        </div>
+      </section>
+      <section class="chapter extra" data-stop="bezhoe" data-app="zana-dashboard" data-scene="zana">
+        <div class="card">
+        <h2>Zana shows how the month is going</h2>
+        <p class="lead">Net position, sales and purchases for the current month.</p>
+        </div>
+      </section>
+      <section class="chapter extra" data-stop="bezhoe" data-app="zen-home" data-scene="zen">
+        <div class="card">
+        <h2>Zendekia shows a teacher what is waiting</h2>
+        <p class="lead">A teacher’s day in Zendekia starts with absence notes, parents’ messages and missing lesson plans.</p>
+        </div>
+      </section>
+      <section class="chapter last" data-stop="bezhoe" data-app="zen-attendance" data-scene="zen">
+        <div class="card">
+        <h2>Zendekia shows attendance for every class</h2>
+        <p class="lead">BeZhoe’s school platform shows how many students are present, late, sick or absent today, class by class.</p>
+        <a class="txt" href="https://bezhoe.id/products/zendekia">See Zendekia on bezhoe.id</a>
+        <div class="acts"><a class="btn" href="#contact">Contact Ali</a><a class="txt" href="#companies">See all five companies</a></div>
+        </div>
+      </section>
+    </div>
+  </div>
+  <section class="companies" id="companies">
+    <h2>The companies behind the route</h2>
+    <ol>
+      <li class="run"><span class="yr">2016 to today</span><h3>PT BeZhoe InfoTek Indonesia</h3><span class="what"><span>Digital products: Zana, Zendekia and Zen-Gati.</span> <a href="https://bezhoe.id/products">All BeZhoe products</a></span><span class="job">CEO and co-founder</span></li>
+      <li class="run"><span class="yr">2025 to today</span><h3>PT Lima Pilar Capital</h3><span class="what">Advice on strategy, finance and tax. Distributor of K-Laser in Indonesia. <a href="https://klaser.id/">klaser.id</a></span><span class="job">Co-founder</span></li>
+      <li class="run"><span class="yr">2010 to today</span><h3>CNT Travel</h3><span class="what">Leisure, hajj and umroh travel</span><span class="job">Co-founder and director</span></li>
+      <li class="end"><span class="yr">2023 to 2025</span><h3>PT Hatra Group Resources</h3><span class="what">Assets, property and financial consulting</span><span class="job">President director</span></li>
+      <li class="end"><span class="yr">2018 to 2024</span><h3>PT Naavee</h3><span class="what">Technology for the marine industry</span><span class="job">Co-founder</span></li>
+    </ol>
+    <a class="btn cta" href="#contact">Contact Ali</a>
+  </section>
 
-    <a class="padel" href="https://asminpadel.alihasyimi.com" target="_blank" rel="noopener" aria-label="Buka Padel Scoring App">
-      <span class="padel__icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="rotate(35 12 12)"><path d="M12 1.5c4 0 6.5 2.5 6.5 6.2 0 3.2-1.8 5.2-3.2 6.8H8.7C7.3 12.9 5.5 10.9 5.5 7.7 5.5 4 8 1.5 12 1.5z"/><path d="M10.4 14.5v1.6h3.2v-1.6M10.9 16.1v5.4h2.2v-5.4"/><circle cx="10" cy="5" r=".75" fill="currentColor" stroke="none"/><circle cx="12" cy="5" r=".75" fill="currentColor" stroke="none"/><circle cx="14" cy="5" r=".75" fill="currentColor" stroke="none"/><circle cx="9" cy="7.8" r=".75" fill="currentColor" stroke="none"/><circle cx="11" cy="7.8" r=".75" fill="currentColor" stroke="none"/><circle cx="13" cy="7.8" r=".75" fill="currentColor" stroke="none"/><circle cx="15" cy="7.8" r=".75" fill="currentColor" stroke="none"/><circle cx="10" cy="10.6" r=".75" fill="currentColor" stroke="none"/><circle cx="12" cy="10.6" r=".75" fill="currentColor" stroke="none"/><circle cx="14" cy="10.6" r=".75" fill="currentColor" stroke="none"/></g></svg>
-      </span>
-      <span class="padel__text"><strong>Padel Scoring App</strong>Catat skor di Asmin Padel Club</span>
-    </a>
+  <section class="abroad">
+    <figure><img src="assets/new-york-show.webp" width="800" height="1066" loading="lazy" alt="Ali in batik and a red Balinese headcloth at the entrance of the New York Times Travel Show"><figcaption>New York, 2017</figcaption></figure>
+    <div>
+      <h2>I have presented Indonesia in six cities abroad</h2>
+      <ul class="cities">
+        <li>New York <span>New York Travel Show</span></li>
+        <li>Boston <span>Boston Travel Show</span></li>
+        <li>Los Angeles <span>Travel &amp; Adventure Show</span></li>
+        <li>London, Bristol, Manchester <span>Wonderful Indonesia sales mission</span></li>
+      </ul>
+    </div>
+  </section>
 
-    <footer>&copy; Ali Hasyimi</footer>
-  </main>
+  <section class="school">
+    <h2>An economics degree, then an MBA</h2>
+    <dl>
+      <div><dt>2023</dt><dd><b>Master of Business Administration</b><span>IPMI University, Jakarta</span></dd></div>
+      <div><dt>2010</dt><dd><b>Bachelor of Economics, accounting</b><span>Pancasila University, Jakarta</span></dd></div>
+    </dl>
+  </section>
+
+  <section class="contact" id="contact">
+    <img src="assets/rinjani-drone.webp" alt="" loading="lazy">
+    <form id="write" novalidate>
+      <h2>What would you like to talk to Ali about?</h2>
+      <p class="direct">Fill this in, or <a href="https://wa.me/6281210701590">open a WhatsApp chat</a> right away.</p>
+      <fieldset><legend class="vh">Topic</legend>
+        <label><input type="radio" name="topic" value="consulting" checked><span>Business consulting</span></label>
+        <label><input type="radio" name="topic" value="digital"><span>A digital product</span></label>
+        <label><input type="radio" name="topic" value="travel"><span>A trip</span></label>
+        <label><input type="radio" name="topic" value="partner"><span>A partnership</span></label>
+      </fieldset>
+      <label class="field"><span>Your name</span><input name="name" autocomplete="name" aria-describedby="err"><span class="err" id="err" role="alert"></span></label>
+      <label class="field"><span>Message (optional)</span><textarea name="more" rows="3"></textarea></label>
+      <div class="acts"><button class="btn" value="mail">Write an email</button><button class="btn ghost" value="wa">Send a WhatsApp</button></div>
+      <p class="res" id="res" role="status"></p>
+    </form>
+  </section>
+</main>
+<footer><p>Ali Hasyimi, Depok, Indonesia</p><p><a href="mailto:ali.hasyimi@outlook.com">ali.hasyimi@outlook.com</a> <a href="https://www.linkedin.com/in/ali-hasyimi-s-e-m-b-a-0b86701b3/">LinkedIn</a> <a href="https://www.instagram.com/alihasyimii/">Instagram</a></p></footer>
+<script src="js/contact.js"></script>
+<script src="js/route.js"></script>
 </body>
 </html>
