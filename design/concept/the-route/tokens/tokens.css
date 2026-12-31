@@ -1,0 +1,25 @@
+:root{
+  --mist:#e6efee;      /* page */
+  --glass:#ffffff;     /* status bar of the apps, white like their headers */
+  --foam:#f8fbfb;      /* raised surfaces, phone screen */
+  --deep:#0d3942;      /* dark bands, phone body, main button */
+  --deep-2:#174c57;    /* ground behind the phone while photos load */
+  --ink:#0f272c;       /* headings, text */
+  --muted:#48636a;     /* secondary text */
+  --rule:#b4caca;      /* hairlines, route not yet travelled */
+  --field:#6f8d92;     /* input borders */
+  --error:#a3281c;     /* form errors */
+  --route:#0a7480;     /* the route, links, focus */
+  --ended:#5f7a7f;     /* stops and companies that ended */
+  --here:#bf6a00;      /* the stop you are at */
+  --on-deep:#e4f1f0;   /* text on deep */
+  --on-deep-2:#a9c8ca; /* secondary text on deep */
+  --display:"Bricolage Grotesque",system-ui,sans-serif;
+  --body:"Instrument Sans",system-ui,sans-serif;
+  --r:14px; --r-phone:46px;
+  --ease-out:cubic-bezier(.23,1,.32,1); --ease-move:cubic-bezier(.77,0,.175,1);
+  --press:140ms; --hover:140ms; --swap:420ms;
+  --zen:#efe7d8; --zana:#1d1a14; /* grounds behind the BeZhoe products, from their own cream and black */
+  --side:#3f7480;      /* side wall of the turning phone */
+  --float:0 30px 70px rgb(13 57 66/.34);
+}

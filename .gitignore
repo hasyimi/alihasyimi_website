@@ -1,3 +1,11 @@
 .DS_Store
 *.DS_Store
 Thumbs.db
+
+# kaizen run state
+.kaizen/*
+!.kaizen/spec*.md
+!.kaizen/config.yml
+!.kaizen/notes/
+.kaizen/notes/*
+!.kaizen/notes/Project/

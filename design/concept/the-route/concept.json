@@ -1,0 +1,141 @@
+{
+  "name": "the-route",
+  "title": "The Route",
+  "kind": "app",
+  "lock": {
+    "kit": "plain HTML and CSS",
+    "version": "none",
+    "platform": "web"
+  },
+  "status": "approved",
+  "approved_by": "site owner",
+  "approved_at": "2026-12-31",
+  "theme": "src/css/site.css",
+  "screens": [
+    {
+      "id": "home",
+      "file": "src/index.html",
+      "shots": [
+        "screens/home-1280.png",
+        "screens/home-390.png"
+      ]
+    },
+    {
+      "id": "whole-route",
+      "file": "src/index.html",
+      "shots": [
+        "screens/whole-route-390.png"
+      ]
+    },
+    {
+      "id": "cnt",
+      "file": "src/index.html",
+      "shots": [
+        "screens/cnt-1280.png",
+        "screens/cnt-390.png"
+      ]
+    },
+    {
+      "id": "2017",
+      "file": "src/index.html",
+      "shots": [
+        "screens/2017-1280.png",
+        "screens/2017-390.png"
+      ]
+    },
+    {
+      "id": "naavee",
+      "file": "src/index.html",
+      "shots": [
+        "screens/naavee-1280.png",
+        "screens/naavee-390.png"
+      ]
+    },
+    {
+      "id": "hatra",
+      "file": "src/index.html",
+      "shots": [
+        "screens/hatra-1280.png",
+        "screens/hatra-390.png"
+      ]
+    },
+    {
+      "id": "lima",
+      "file": "src/index.html",
+      "shots": [
+        "screens/lima-1280.png",
+        "screens/lima-390.png"
+      ]
+    },
+    {
+      "id": "bezhoe",
+      "file": "src/index.html",
+      "shots": [
+        "screens/bezhoe-1280.png",
+        "screens/bezhoe-390.png"
+      ]
+    },
+    {
+      "id": "zana-home",
+      "file": "src/index.html",
+      "shots": [
+        "screens/zana-home-1280.png",
+        "screens/zana-home-390.png"
+      ]
+    },
+    {
+      "id": "zana-dashboard",
+      "file": "src/index.html",
+      "shots": [
+        "screens/zana-dashboard-1280.png"
+      ]
+    },
+    {
+      "id": "zendekia-teacher",
+      "file": "src/index.html",
+      "shots": [
+        "screens/zendekia-teacher-1280.png"
+      ]
+    },
+    {
+      "id": "zendekia-attendance",
+      "file": "src/index.html",
+      "shots": [
+        "screens/zendekia-attendance-1280.png",
+        "screens/zendekia-attendance-390.png"
+      ]
+    },
+    {
+      "id": "companies",
+      "file": "src/index.html",
+      "shots": [
+        "screens/companies-1280.png",
+        "screens/companies-390.png"
+      ]
+    },
+    {
+      "id": "abroad",
+      "file": "src/index.html",
+      "shots": [
+        "screens/abroad-1280.png",
+        "screens/abroad-390.png"
+      ]
+    },
+    {
+      "id": "school",
+      "file": "src/index.html",
+      "shots": [
+        "screens/school-1280.png",
+        "screens/school-390.png"
+      ]
+    },
+    {
+      "id": "contact",
+      "file": "src/index.html",
+      "shots": [
+        "screens/contact-1280.png",
+        "screens/contact-390.png"
+      ]
+    }
+  ]
+}
