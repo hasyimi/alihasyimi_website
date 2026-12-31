@@ -85,6 +85,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .bar{display:flex;align-items:center;gap:8px;padding:18px 20px 12px;color:var(--muted);font-size:15px}
 .year{font-family:var(--display);font-weight:700;font-size:34px;line-height:1;color:var(--ink);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
 .face{width:44px;height:44px;border-radius:50%;object-fit:cover;margin-left:auto}
+@media(max-height:639px){#barnote{display:none}} /* the phone is too narrow for the year, the note and the face */
 .map{position:relative;flex:1;min-height:0;overflow:hidden;background:#9acdd0}
 .world{position:absolute;left:0;top:0;width:360px;height:540px;transform-origin:0 0}
 .world svg{display:block;overflow:visible}

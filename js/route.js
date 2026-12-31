@@ -83,7 +83,8 @@ function draw(v, id, covered, strength) {
   const top = narrow.matches ? 66 : 0;
   const routeHeight = low - top;
   const settled = strength > .75;
-  // A single column needs 44px between rows. On short maps alternate sides.
+  // A single column needs 44px between rows. On short maps each label takes the side of its stop,
+  // and the first one stands just right of the hiker.
   const compact = over && routeHeight * .72 / 5 < 44;
   map.classList.toggle('compact', compact && w < 284);
   for (const s of STOPS) {
@@ -94,7 +95,7 @@ function draw(v, id, covered, strength) {
     const shift = { hatra: -48, lima: 52, naavee: -66, bezhoe: 55, cnt: 0, y2017: 55 };
 
     const row = { bezhoe: 0, hatra: 1, lima: 2, naavee: 3, y2017: 4, cnt: 5 }[s.id];
-    const dx = compact ? (row % 2 ? w - b.offsetWidth - 6 : 6) :
+    const dx = compact ? (s.id === 'cnt' ? px + 14 : row % 2 ? 6 : w - b.offsetWidth - 6) :
       Math.max(7, Math.min(left + (over ? shift[s.id] || 0 : 0), w - b.offsetWidth - 7));
     const cy = compact ? top + (row === 5 ? routeHeight - 24 : 38 + row * (routeHeight - 114) / 4) :
       over ? top + routeHeight * .19 + row * (routeHeight * .72 / 5) :
